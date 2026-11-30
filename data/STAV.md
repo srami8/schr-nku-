@@ -45,4 +45,7 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
   + CAPTCHA – v cloudu nejde, Nawratovi přes snímky od Radka nebo FamilySearch.
 - Staré Město: online N do 1902, O do 1898, Z do 1937 (kn. 15A); novější na MÚ Nová Bystřice (deník #1).
 - Schramhauserovi: mlýn v Dětříši (Dietreichs) získali až po roce 1945 → zjistit, odkud přišli (zeptat se babičky
-  Marie: kde se narodil děda Jan 1937, kde žila rodina za války). Listování knihou zemřelých 15A přerušeno (deník #4).
+  Marie: kde se narodil děda Jan 1937, kde žila rodina za války). Kniha zemřelých 15A (1905–1937) celá prošlá, Schramhauser/Šrámek/Strnad nenalezeni (deník #6, #7, #9);
+  stopa Jelinek (Deutsch-Bernschlag 10, deník #7); mlýn Dietreichs čp. 1 v r. 1927 (deník #9).
+- Nová Bystřice: online N do 1913, O do 1937 (26B s indexem), Z do 1939 (33A s indexem) – deník #8. Další krok:
+  rejstřík Z 1915–1939 a O 1934–1937 na Strnady.
