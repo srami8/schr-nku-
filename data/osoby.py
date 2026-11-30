@@ -44,8 +44,8 @@ P = {
              note="Údaj od Radka (pravnuk): otec dědy Jiřího. Rodina z Karviné."),
     13: dict(n="Alžběta Nawratová (rodné příjmení ?)", y="", st="fam", f=[], r=[],
              note="Údaj od Radka (pravnuk): matka dědy Jiřího. Nawratová je příjmení po manželovi, rodné neznáme."),
-    14: dict(n="Šrámek (křestní jméno ?)", y="", st="fam", f=[], r=[],
-             note="Údaj od Radka (pravnuk): otec babičky Věry Šrámkové (Radek upřesnil, že jde o jeho pradědu, ne o pradědu babičky). Křestní jméno zatím neznáme."),
+    14: dict(n="Josef (?) Šrámek", y="", st="fam", f=[], r=[],
+             note="Údaj od Radka (pravnuk): otec babičky Věry Šrámkové (Radek upřesnil, že jde o jeho pradědu, ne o pradědu babičky). Křestní jméno nejisté: „buď Josef, nebo František“ (Radek)."),
     15: dict(n="Šrámková (jméno a rodné příjmení ?)", y="", st="fam", f=[], r=[],
              note="Údaj od Radka: matka babičky Věry, „Šrámková“ – příjmení po manželovi, rodné neznáme."),
 }
