@@ -23,7 +23,15 @@ P = {
     2: dict(n="Jan Schramhauser", y="* 1967", st="fam", f=["* 1967 Jindřichův Hradec"], r=[],
             note="Žijící – údaje jen základní. Údaj od Radka (syn)."),
     3: dict(n="Martina Návratová", y="* 1973", st="fam", f=["* 1973 Dačice"], r=[],
-            note="Žijící – údaje jen základní. Provdaná Schramhauserová. Údaj od Radka (syn)."),
+            note="Žijící – údaje jen základní. Provdaná Schramhauserová. Údaj od Radka (syn). Rodné příjmení Radek napsal „Návratová“, otec je ale Jiří Nawrat (s W) – ověřit, jak se píše."),
+    4: dict(n="Jan Schramhauser", y="", st="fam", f=[], r=[],
+            note="Údaj od Radka (vnuk): pocházel „nejspíše ze Starého Města pod Landštejnem“. Rok narození a zda žije zatím nevíme."),
+    5: dict(n="Marie Strnadová", y="* asi 1949", st="fam", f=["* asi 1949 Nová Bystřice"], r=[],
+            note="Údaj od Radka (vnuk). Provdaná Schramhauserová. Zda žije zatím nevíme."),
+    6: dict(n="Jiří Nawrat", y="", st="fam", f=[], r=[],
+            note="Údaj od Radka (vnuk): „Návrat s dvojitým W“ = Nawrat (polský pravopis, běžný na Karvinsku). Pocházel z Karviné. Rok narození a zda žije zatím nevíme."),
+    7: dict(n="Věra Šrámková", y="* 1951", st="fam", f=["* 1951"], r=[],
+            note="Údaj od Radka (vnuk). Provdaná Nawratová/Návratová. Místo narození a zda žije zatím nevíme."),
 }
 
 # Rody = osm větví podle pradědečků a prababiček (čísla 8–15). Doplňte, jakmile je znáte:
