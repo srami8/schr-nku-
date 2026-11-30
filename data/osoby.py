@@ -18,6 +18,12 @@
 # Neznámý otec nemanželského dítěte: dict(n="otec neuveden", st="unk", f=[], note="…")
 
 P = {
+    1: dict(n="Radek Schramhauser", y="* 1993", st="fam", sex="M", f=[], r=[],
+            note="Žijící – údaje jen základní. Výchozí osoba. V první zprávě napsal „Schramauser“ (bez h) – ověřit pravopis."),
+    2: dict(n="Jan Schramhauser", y="* 1967", st="fam", f=["* 1967 Jindřichův Hradec"], r=[],
+            note="Žijící – údaje jen základní. Údaj od Radka (syn)."),
+    3: dict(n="Martina Návratová", y="* 1973", st="fam", f=["* 1973 Dačice"], r=[],
+            note="Žijící – údaje jen základní. Provdaná Schramhauserová. Údaj od Radka (syn)."),
 }
 
 # Rody = osm větví podle pradědečků a prababiček (čísla 8–15). Doplňte, jakmile je znáte:

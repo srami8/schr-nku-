@@ -4,8 +4,9 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Pro koho
-- Výchozí osoba: (doplnit – jméno, rok a místo narození)
-- Kdo s Claudem pracuje a jak chce komunikovat: (doplnit)
+- Výchozí osoba: Radek Schramhauser, * 1993 (místo narození zatím neuvedeno)
+- Kdo s Claudem pracuje a jak chce komunikovat: Radek sám, česky, stručně. Pracuje v cloudové session
+  (claude.ai/code) – projekt je v git repozitáři, po každém kroku uložit a pushnout.
 
 ## Kde co je
 | Soubor | Obsah |
@@ -34,4 +35,7 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
 ## Rozpracováno (aktualizovat průběžně)
-- (zatím nic)
+- Fáze 1 (rozhovor s rodinou): známe Radka a rodiče. Dál: prarodiče z obou stran, která větev je
+  z Nové Bystřice a která ze Starého Města pod Landštejnem, pravopis příjmení.
+- Síť: cloudové prostředí zatím nepouští na weby archivů (ARON, Porta fontium, eBadatelna, Matricula).
+  Matriky regionu jsou v SOA Třeboň – povolit, až budou potřeba.
