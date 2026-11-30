@@ -24,7 +24,7 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
     Upřesnění (Radek): Šrámek byl **otec** babičky Věry, tedy Radkův praděda („špatně jsem to formuloval“).
   - Babička Marie se dnes jmenuje Schramhauserová, za svobodna Strnadová (Radek).
   - Otec dědy Jiřího Nawrata: také Jiří Nawrat, matka Alžběta Nawratová.
-  - Otec babičky Marie (roz. Strnadové) se jmenoval Strnad (křestní jméno zatím neznáme).
+  - Otec babičky Marie (roz. Strnadové) se jmenoval Jiří Strnad.
   - Matka dědy Jana Schramhausera (* 1937) se jmenovala také Marie (rodné příjmení zatím neznáme).
   - Děda Jan se podle Radka narodil „někde kolem Starého Města pod Landštejnem“.
 - Mlýn (Radek): stál ve Starém Městě pod Landštejnem, říkalo se mu Schramhauserův mlýn, dříve také
