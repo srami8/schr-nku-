@@ -32,7 +32,7 @@ P = {
             note="Údaj od Radka (vnuk): „Návrat s dvojitým W“ = Nawrat (polský pravopis, běžný na Karvinsku). Pochází z Karviné (narozen tam? upřesnit)."),
     7: dict(n="Věra Šrámková", y="1951–2020", st="fam", f=["* 1951 Staré Město pod Landštejnem (?)", "† 2020"], r=[],
             note="Údaj od Radka (vnuk). Provdaná Nawratová. Pocházela ze Starého Města pod Landštejnem."),
-    8: dict(n="Jan Schramhauser", y="", st="fam", f=["mlynář (?) ve Starém Městě pod Landštejnem – Schramhauserův mlýn, dříve Rupův mlýn"], r=[],
+    8: dict(n="Jan Schramhauser", y="", st="fam", f=["mlynář (?) v Dětříši (Dietreichs) u Starého Města pod Landštejnem – Schramhauserův mlýn, dříve Rupův mlýn"], r=[],
             note="Údaj od Radka (pravnuk): otec dědy Jana, „nejspíše pocházel ze Starého Města pod Landštejnem, protože tam kdysi měl mlýn“."),
     9: dict(n="matka Jana Schramhausera (* 1937)", st="unk", f=[], r=[], note="Jméno zatím neznáme."),
     10: dict(n="otec Marie Strnadové (* asi 1949)", st="unk", f=[], r=[],
@@ -52,7 +52,7 @@ P = {
 # Rody = osm větví podle pradědečků a prababiček (čísla 8–15). Doplňte, jakmile je znáte:
 # 8: ("Novákové", "Jedna věta, kdo to byli a odkud – ukáže se na webu u rodu."),
 LINES = {
-    8: ("Schramhauserové", "Rod z jihu Čech, podle rodinného vyprávění mlynáři ve Starém Městě pod Landštejnem."),
+    8: ("Schramhauserové", "Rod z jihu Čech, podle rodinného vyprávění mlynáři v Dětříši u Starého Města pod Landštejnem."),
     11: ("Strnadovi", "Rod z Nové Bystřice."),
     12: ("Nawratové", "Rod z Karviné na Těšínsku."),
     14: ("Šrámkové", "Rod ze Starého Města pod Landštejnem."),

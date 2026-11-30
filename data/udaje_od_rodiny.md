@@ -26,3 +26,5 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
   - Otec dědy Jiřího Nawrata: také Jiří Nawrat, matka Alžběta Nawratová.
 - Mlýn (Radek): stál ve Starém Městě pod Landštejnem, říkalo se mu Schramhauserův mlýn, dříve také
   Rupův mlýn. Po roce 1945 ještě stál, někdy v 80. letech byl zbořen.
+  Upřesnění (Radek): mlýn nebyl přímo ve Starém Městě, ale v **Dětříši** (obec patřící pod Staré Město;
+  německy Dietreichs).
