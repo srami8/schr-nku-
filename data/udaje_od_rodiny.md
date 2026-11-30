@@ -23,3 +23,5 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
   - „Praděda mojí babičky Věry Návratové se jmenoval Šrámek a babička a její máma Šrámková.“
     (upřesnit: otec babičky Věry?)
   - Otec dědy Jiřího Nawrata: také Jiří Nawrat, matka Alžběta Nawratová.
+- Mlýn (Radek): stál ve Starém Městě pod Landštejnem, říkalo se mu Schramhauserův mlýn, dříve také
+  Rupův mlýn. Po roce 1945 ještě stál, někdy v 80. letech byl zbořen.
