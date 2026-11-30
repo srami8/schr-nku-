@@ -35,8 +35,9 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
 ## Rozpracováno (aktualizovat průběžně)
-- Fáze 1 (rozhovor s rodinou): známe Radka, rodiče a prarodiče (4–7, všichni zemřelí). Dál: kteří
-  prarodiče zemřeli 2020 (a kdy ostatní), pak pradědečkové (8–15).
+- Fáze 1 (rozhovor s rodinou): známe Radka, rodiče, prarodiče (4–7; babička Marie 5 žije) a část
+  pradědečků (8, 11, 12, 13, 14/15 jen příjmení). Otevřené: č. 14 – otec babičky Věry, nebo její praděda?;
+  Marie Strnadová (11) – rodné příjmení nebo po manželovi?; doporučit rozhovor s babičkou Marií.
 - Archivy: Schramhauserovi a Strnadovi → SOA Třeboň; Nawratovi (Karviná) → Zemský archiv v Opavě
   (jen v prohlížeči Claude in Chrome); Šrámkovi (Staré Město pod Landštejnem) → SOA Třeboň.
 - Síť: cloudové prostředí zatím nepouští na weby archivů (ARON, Porta fontium, eBadatelna, Matricula).
