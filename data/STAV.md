@@ -35,9 +35,9 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
 ## Rozpracováno (aktualizovat průběžně)
-- Fáze 1 (rozhovor s rodinou): známe Radka, rodiče a jména prarodičů (4–7). Dál: zda prarodiče žijí,
-  data a místa úmrtí, roky narození dědů, pravopis Nawrat/Návrat u maminky, pak pradědečkové (8–15).
+- Fáze 1 (rozhovor s rodinou): známe Radka, rodiče a prarodiče (4–7, všichni zemřelí). Dál: kteří
+  prarodiče zemřeli 2020 (a kdy ostatní), pak pradědečkové (8–15).
 - Archivy: Schramhauserovi a Strnadovi → SOA Třeboň; Nawratovi (Karviná) → Zemský archiv v Opavě
-  (jen v prohlížeči Claude in Chrome); Šrámkovi – místo zatím neznámé.
+  (jen v prohlížeči Claude in Chrome); Šrámkovi (Staré Město pod Landštejnem) → SOA Třeboň.
 - Síť: cloudové prostředí zatím nepouští na weby archivů (ARON, Porta fontium, eBadatelna, Matricula).
   Matriky regionu jsou v SOA Třeboň – povolit, až budou potřeba.
