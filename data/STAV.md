@@ -44,3 +44,5 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
   (Chromium headless) ve scratchpadu. Ostatní archivy blokované. ZA Opava (Karviná) vyžaduje Claude in Chrome
   + CAPTCHA – v cloudu nejde, Nawratovi přes snímky od Radka nebo FamilySearch.
 - Staré Město: online N do 1902, O do 1898, Z do 1937 (kn. 15A); novější na MÚ Nová Bystřice (deník #1).
+- Schramhauserovi: mlýn v Dětříši (Dietreichs) získali až po roce 1945 → zjistit, odkud přišli (zeptat se babičky
+  Marie: kde se narodil děda Jan 1937, kde žila rodina za války). Listování knihou zemřelých 15A přerušeno (deník #4).

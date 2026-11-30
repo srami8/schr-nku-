@@ -28,3 +28,5 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
   Rupův mlýn. Po roce 1945 ještě stál, někdy v 80. letech byl zbořen.
   Upřesnění (Radek): mlýn nebyl přímo ve Starém Městě, ale v **Dětříši** (obec patřící pod Staré Město;
   německy Dietreichs).
+  Upřesnění (Radek): mlýn měl praděda Jan **až po válce, po odsunu Němců** (předtím „Rupův mlýn“ –
+  zřejmě po předchozích, nejspíš německých majitelích).
