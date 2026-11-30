@@ -23,6 +23,7 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
   - „Praděda mojí babičky Věry Návratové se jmenoval Šrámek a babička a její máma Šrámková.“
     Upřesnění (Radek): Šrámek byl **otec** babičky Věry, tedy Radkův praděda („špatně jsem to formuloval“).
   - Otec babičky Věry se jmenoval „buď Josef, nebo František“ Šrámek (Radek si není jistý).
+  - Matka babičky Věry: Marie Šrámková, za svobodna Jelínková (Radek).
   - Babička Marie se dnes jmenuje Schramhauserová, za svobodna Strnadová (Radek).
   - Otec dědy Jiřího Nawrata: také Jiří Nawrat, matka Alžběta Nawratová.
   - Otec babičky Marie (roz. Strnadové) se jmenoval Jiří Strnad.
