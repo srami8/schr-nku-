@@ -40,5 +40,7 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
   Marie Strnadová (11) – rodné příjmení nebo po manželovi?; doporučit rozhovor s babičkou Marií.
 - Archivy: Schramhauserovi a Strnadovi → SOA Třeboň; Nawratovi (Karviná) → Zemský archiv v Opavě
   (jen v prohlížeči Claude in Chrome); Šrámkovi (Staré Město pod Landštejnem) → SOA Třeboň.
-- Síť: cloudové prostředí zatím nepouští na weby archivů (ARON, Porta fontium, eBadatelna, Matricula).
-  Matriky regionu jsou v SOA Třeboň – povolit, až budou potřeba.
+- Síť: prostředí „schr-nku-“ povoluje digi.ceskearchivy.cz (SOA Třeboň); prohlížeč = Playwright skript
+  (Chromium headless) ve scratchpadu. Ostatní archivy blokované. ZA Opava (Karviná) vyžaduje Claude in Chrome
+  + CAPTCHA – v cloudu nejde, Nawratovi přes snímky od Radka nebo FamilySearch.
+- Staré Město: online N do 1902, O do 1898, Z do 1937 (kn. 15A); novější na MÚ Nová Bystřice (deník #1).
