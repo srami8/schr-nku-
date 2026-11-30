@@ -36,8 +36,8 @@ P = {
             note="Údaj od Radka (pravnuk): otec dědy Jana. Mlýn v Dětříši získal až po válce, po odsunu Němců – odkud rodina přišla před rokem 1945, zatím nevíme. Mlýn = Ruppův (Spálený) mlýn / Hammermühle na Pstruhovci, kat. Kuní; zbořen vojskem 1984–85 (zanikleobce.cz, deník #5)."),
     9: dict(n="Marie (rodné příjmení ?)", y="", st="fam", f=[], r=[],
             note="Údaj od Radka (pravnuk): matka dědy Jana (* 1937), provdaná Schramhauserová. Rodné příjmení zatím neznáme."),
-    10: dict(n="otec Marie Strnadové (* asi 1949)", st="unk", f=[], r=[],
-             note="Jméno zatím neznáme. Dcera se za svobodna jmenovala Strnadová – otec byl tedy nejspíš Strnad (neověřeno)."),
+    10: dict(n="Strnad (křestní jméno ?)", y="", st="fam", f=[], r=[],
+             note="Údaj od Radka (pravnuk): otec babičky Marie (roz. Strnadové) se jmenoval Strnad. Křestní jméno zatím neznáme."),
     11: dict(n="Marie Strnadová", y="", st="fam", f=["žila v Nové Bystřice"], r=[],
              note="Údaj od Radka (pravnuk): matka babičky Marie (roz. Strnadové, nyní Schramhauserové). Strnadová je u ní nejspíš příjmení po manželovi – rodné příjmení zatím neznáme; upřesnit."),
     12: dict(n="Jiří Nawrat", y="", st="fam", f=[], r=[],
@@ -54,7 +54,7 @@ P = {
 # 8: ("Novákové", "Jedna věta, kdo to byli a odkud – ukáže se na webu u rodu."),
 LINES = {
     8: ("Schramhauserové", "Po roce 1945 mlynáři v Dětříši u Starého Města pod Landštejnem; odkud rod přišel, hledáme."),
-    11: ("Strnadovi", "Rod z Nové Bystřice."),
+    10: ("Strnadovi", "Rod z Nové Bystřice."),
     12: ("Nawratové", "Rod z Karviné na Těšínsku."),
     14: ("Šrámkové", "Rod ze Starého Města pod Landštejnem."),
 }
