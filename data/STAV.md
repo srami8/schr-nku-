@@ -36,6 +36,6 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Rozpracováno (aktualizovat průběžně)
 - Fáze 1 (rozhovor s rodinou): známe Radka a rodiče. Dál: prarodiče z obou stran, která větev je
-  z Nové Bystřice a která ze Starého Města pod Landštejnem, pravopis příjmení.
+  z Nové Bystřice a která ze Starého Města pod Landštejnem.
 - Síť: cloudové prostředí zatím nepouští na weby archivů (ARON, Porta fontium, eBadatelna, Matricula).
   Matriky regionu jsou v SOA Třeboň – povolit, až budou potřeba.
