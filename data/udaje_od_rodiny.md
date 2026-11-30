@@ -21,7 +21,8 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
     protože tam kdysi měl mlýn“.
   - Matka babičky Marie Strnadové: také Marie Strnadová, žila v Nové Bystřici.
   - „Praděda mojí babičky Věry Návratové se jmenoval Šrámek a babička a její máma Šrámková.“
-    (upřesnit: otec babičky Věry?)
+    Upřesnění (Radek): Šrámek byl **otec** babičky Věry, tedy Radkův praděda („špatně jsem to formuloval“).
+  - Babička Marie se dnes jmenuje Schramhauserová, za svobodna Strnadová (Radek).
   - Otec dědy Jiřího Nawrata: také Jiří Nawrat, matka Alžběta Nawratová.
 - Mlýn (Radek): stál ve Starém Městě pod Landštejnem, říkalo se mu Schramhauserův mlýn, dříve také
   Rupův mlýn. Po roce 1945 ještě stál, někdy v 80. letech byl zbořen.

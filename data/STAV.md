@@ -36,8 +36,8 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Rozpracováno (aktualizovat průběžně)
 - Fáze 1 (rozhovor s rodinou): známe Radka, rodiče, prarodiče (4–7; babička Marie 5 žije) a část
-  pradědečků (8, 11, 12, 13, 14/15 jen příjmení). Otevřené: č. 14 – otec babičky Věry, nebo její praděda?;
-  Marie Strnadová (11) – rodné příjmení nebo po manželovi?; doporučit rozhovor s babičkou Marií.
+  pradědečků (8, 11, 12, 13, 14/15 jen příjmení; 14 = otec babičky Věry, potvrzeno). Otevřené: rodné
+  příjmení Marie Strnadové (11) a jméno jejího muže (10, asi Strnad); doporučit rozhovor s babičkou Marií.
 - Archivy: Schramhauserovi a Strnadovi → SOA Třeboň; Nawratovi (Karviná) → Zemský archiv v Opavě
   (jen v prohlížeči Claude in Chrome); Šrámkovi (Staré Město pod Landštejnem) → SOA Třeboň.
 - Síť: prostředí „schr-nku-“ povoluje digi.ceskearchivy.cz (SOA Třeboň); prohlížeč = Playwright skript
