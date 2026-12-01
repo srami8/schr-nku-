@@ -45,3 +45,4 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
 - Děda Jan Schramhauser se narodil **ve Skořicích, okres Rokycany**, v březnu 1937 – Radek napsal „17. 3. 1937“
   a hned nato „19. 3. 1937“ (upřesnit) (1. 12. 2026).
 - Rodiče dědy Jana (* 1937): **Jan Schramhauser** a **Marie Schramhauserová, rozená Marešová** (Radek, 1. 12. 2026).
+  Upřesnění (Radek): správné datum narození dědy je **17. 3. 1937**.
