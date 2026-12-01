@@ -7,8 +7,8 @@ Co by šlo zjistit jen v badatelně archivu nebo na matričním úřadě (a pro�
   uvádí datum a místo narození.
 - **Matriční úřad:** narození 1937 je mladší než 100 let → jen pro rodinu. Radek jako vnuk může požádat
   o **doslovný výpis** z knihy narozených (s doložením příbuzenství: Radkův rodný list + rodný list otce Jana).
-  Pokud se děda narodil ve farnosti Staré Město pod Landštejnem: knihy N 1921–1941 jsou na
-  **matričním úřadě v Nové Bystřici** (nedigitalizované, deník #1). Doslovný výpis obsahuje i rodiče a poznámky.
+  Děda se narodil ve **Skořicích (okr. Rokycany)** → matrika narozených 1937 je na matričním úřadě, pod který
+  Skořice patří (pravděpodobně MÚ Rokycany nebo obecní úřad – ověřit). Doslovný výpis obsahuje rodiče a poznámky.
 
 ## Schramhauserův / Ruppův mlýn u Dětříše po roce 1945
 - Přidělení konfiskátu (mlýn po odsunutých Němcích) – spisy osidlovací komise / národní správy a ONV
