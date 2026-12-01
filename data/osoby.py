@@ -75,6 +75,13 @@ ISSUES = [
 # Hypotézy o původu rodu nad rámec doložené linie (zobrazí se na stránce rodu):
 # dict(rod=8, nadpis="Hypotéza: Novákové z Lhoty", text="…", polozky=[("Jan Novák", "kmotr 1681…")], zaznamy=["klic"])
 HYPOTEZY = [
+    dict(rod=8, nadpis="Hypotéza: Schramhauserové z farnosti Lodhéřov u Jindřichova Hradce",
+         text="Rodina tušila původ „od Jindřichova Hradce, z Radouně“. V matrikách farnosti Lodhéřov (Dolní Radouň, Lodhéřov, Najdek, Studnice, Velký Ratmírov) žili v 19. století Schramhauserové v domě čp. 119 ve vsi Wenkerschlag (nejspíš Dolní Radouň – ověřit). Spojení s pradědou Janem zatím chybí.",
+         polozky=[("Mathias Schramhauser (asi 1855)", "domkářův syn z Wenkerschlagu čp. 119, 1. 2. 1881 si vzal Theresii Kasperovou z Ringerschlagu čp. 76"),
+                  ("Mathias Schramhauser starší", "domkář ve Wenkerschlagu čp. 119, žena Eleonora(?) roz. Dvořáková (Dworzak)"),
+                  ("Christoph Schramhauser", "přípisek v rejstříku oddaných Lodhéřov 1807–1907, rok neznámý"),
+                  ("rejstřík zemřelých Lodhéřov", "Schramhauser – Wenkerschlag 119: Anna 1846, (Catharina? 1855), […] 1885, Maria 1888 (čp. 118) a 1890, Anna 1893")],
+         zaznamy=["lodherov_snatek_mathias_schramhauser_1881"]),
 ]
 
 # Předek v rodokmenu vícekrát (příbuzní rodiče): {alias: hlavní číslo}, např. {350: 140}
