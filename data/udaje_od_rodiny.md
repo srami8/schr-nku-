@@ -49,3 +49,7 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
 - Děda Jan měl kromě sestry Marie i bratra **Jiřího Schramhausera**, který žil v **Plzni** a zemřel „tak 2–3 roky zpátky“
   (asi 2023–2024) (Radek, 1. 12. 2026).
 - Jiřího syn, také **Jiří Schramhauser**, žije v Plzni nebo okolí (žijící – jen pro kontakt, ne na web) (Radek).
+  **Oprava (Radek, 1. 12. 2026):** bratr dědy se jmenoval **Jaroslav**, ne Jiří; syn Jiří je Jaroslavův syn.
+  Parte (dokumenty/parte_jaroslav_schramhauser_2024.jpg): „Jaroslav Schramhauser, zesnul v pondělí dne 22. ledna
+  2024 ve věku 82 let“ (tj. * 1941 nebo I/1942); rozloučení v tichosti. Jménem rodiny: Milada (manželka),
+  Jiří s rodinou (syn), ostatní příbuzní. (Manželka a syn žijí – jen pro kontakt, ne na web.)
