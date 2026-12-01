@@ -63,7 +63,7 @@ LINES = {
 # Příbuzní mimo přímou linii (sourozenci, strýcové…): k = číslo předka, ke kterému patří.
 # dict(k=16, n="Josef Novák (1865–1920)", t="Bratr Jana. Kovář v …", r=["klic_zapisu"])
 SIDE = [
-    dict(k=4, n="Marie Šramhauserová (provdaná Pěkná)", t="Sestra dědy Jana (* 1937). Za svobodna Šramhauserová (Radek píše takto, česky), po sňatku Pěkná. Údaj od Radka.", r=[]),
+    dict(k=4, n="Marie Schramhauserová (provdaná Pěkná)", t="Sestra dědy Jana (* 1937). Za svobodna Schramhauserová, po sňatku Pěkná. Údaj od Radka.", r=[]),
 ]
 
 # Rozpory a otevřené otázky (na web do „Co hledáme“) jako dvojice (otázka, odpověď). Odpověď začněte

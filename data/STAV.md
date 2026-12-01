@@ -33,6 +33,8 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 4. Nejistá čtení označím (?) – nic nedomýšlím.
 5. Ke každému novému zápisu: výřez (`tools/vyrez.py`), rámeček (`tools/ramecek.py`) a přepis s překladem.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
+7. **Příjmení Schramhauser se píše vždy se SCH** (Schramhauser, Schramhauserová) – i když Radkova zpráva
+   napíše „Šramhauser“, „Šramouzer“ apod. (přepis z hlasu). Nikdy nezapisovat se Š.
 
 ## Rozpracováno (aktualizovat průběžně)
 - Fáze 1 (rozhovor s rodinou): známe Radka, rodiče, prarodiče (4–7; babička Marie 5 žije) a část
