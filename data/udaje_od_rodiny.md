@@ -48,3 +48,4 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
   Upřesnění (Radek): správné datum narození dědy je **17. 3. 1937**.
 - Děda Jan měl kromě sestry Marie i bratra **Jiřího Schramhausera**, který žil v **Plzni** a zemřel „tak 2–3 roky zpátky“
   (asi 2023–2024) (Radek, 1. 12. 2026).
+- Jiřího syn, také **Jiří Schramhauser**, žije v Plzni nebo okolí (žijící – jen pro kontakt, ne na web) (Radek).
