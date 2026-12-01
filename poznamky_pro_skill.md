@@ -17,3 +17,5 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
 - SOA Třeboň: tlačítka v levém menu stránky obce jsou bez textu; spolehlivé je zavolat v rámu `ram_obsah`
   `ot_mat("/pages/klicova/klicmaterial1.php?typ=2")` (matriky, seznam) nebo `ot_mat("/pages/indexes_general.php?menu2=4")`
   (rejstříky); výsledek se načte do rámu `invframe`. Číslo knihy pro adresu snímku je v `onclick="otevri('menu=3&id=<kniha>')"` řádku.
+- Porta fontium (portafontium.py) v cloudu po povolení hostu www.portafontium.eu funguje bez prohlížeče; `snimek … nahled`
+  stačí na čtení tištěných indexů (záložky písmen na okraji – rychlá orientace).
