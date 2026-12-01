@@ -56,7 +56,7 @@ LINES = {
     8: ("Schramhauserové", "Po roce 1945 mlynáři v Dětříši u Starého Města pod Landštejnem; odkud rod přišel, hledáme."),
     10: ("Strnadovi", "Rod z Nové Bystřice."),
     12: ("Nawratové", "Rod z Karviné na Těšínsku."),
-    14: ("Šrámkové", "Rod z Votic; praděda František se přistěhoval do Starého Města pod Landštejnem."),
+    14: ("Šrámkové", "Rod z Votic."),
     15: ("Jelínkovi", "Rod z Ratibořských Hor u Tábora."),
 }
 
