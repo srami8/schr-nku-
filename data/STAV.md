@@ -47,5 +47,7 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 - Schramhauserovi: mlýn v Dětříši (Dietreichs) získali až po roce 1945 → zjistit, odkud přišli (zeptat se babičky
   Marie: kde se narodil děda Jan 1937, kde žila rodina za války). Kniha zemřelých 15A (1905–1937) celá prošlá, Schramhauser/Šrámek/Strnad nenalezeni (deník #6, #7, #9);
   stopa Jelinek (Deutsch-Bernschlag 10, deník #7); mlýn Dietreichs čp. 1 v r. 1927 (deník #9).
+- Šrámkovi: František Šrámek z Votic (SOA Praha – eBadatelna, jen prohlížeč, host zatím neodblokovaný);
+  Marie Jelínková z Ratibořských Hor (SOA Třeboň, digi.ceskearchivy.cz/RatiborskeHory).
 - Nová Bystřice: online N do 1913, O do 1937 (26B s indexem), Z do 1939 (33A s indexem) – deník #8. Další krok:
   rejstřík Z 1915–1939 a O 1934–1937 na Strnady.

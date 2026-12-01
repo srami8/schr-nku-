@@ -44,10 +44,10 @@ P = {
              note="Údaj od Radka (pravnuk): otec dědy Jiřího. Rodina z Karviné."),
     13: dict(n="Alžběta Nawratová (rodné příjmení ?)", y="", st="fam", f=[], r=[],
              note="Údaj od Radka (pravnuk): matka dědy Jiřího. Nawratová je příjmení po manželovi, rodné neznáme."),
-    14: dict(n="Josef (?) Šrámek", y="", st="fam", f=[], r=[],
-             note="Údaj od Radka (pravnuk): otec babičky Věry Šrámkové (Radek upřesnil, že jde o jeho pradědu, ne o pradědu babičky). Křestní jméno nejisté: „buď Josef, nebo František“ (Radek)."),
-    15: dict(n="Marie Jelínková", y="", st="fam", f=[], r=[],
-             note="Údaj od Radka (pravnuk): matka babičky Věry, provdaná Šrámková, za svobodna Jelínková."),
+    14: dict(n="František Šrámek", y="", st="fam", f=["pocházel z Votic"], r=[],
+             note="Údaj od Radka (pravnuk): otec babičky Věry Šrámkové, pocházel z Votic."),
+    15: dict(n="Marie Jelínková", y="", st="fam", f=["pocházela z Ratibořských Hor u Tábora, přistěhovala se do Starého Města pod Landštejnem"], r=[],
+             note="Údaj od Radka (pravnuk): matka babičky Věry, provdaná Šrámková, za svobodna Jelínková. Rodina Jelinek z Deutsch-Bernschlag (deník #7) s ní tedy nejspíš nesouvisí."),
 }
 
 # Rody = osm větví podle pradědečků a prababiček (čísla 8–15). Doplňte, jakmile je znáte:
@@ -56,8 +56,8 @@ LINES = {
     8: ("Schramhauserové", "Po roce 1945 mlynáři v Dětříši u Starého Města pod Landštejnem; odkud rod přišel, hledáme."),
     10: ("Strnadovi", "Rod z Nové Bystřice."),
     12: ("Nawratové", "Rod z Karviné na Těšínsku."),
-    14: ("Šrámkové", "Rod ze Starého Města pod Landštejnem."),
-    15: ("Jelínkovi", "Rod prababičky Marie, matky babičky Věry Šrámkové."),
+    14: ("Šrámkové", "Rod z Votic; praděda František se přistěhoval do Starého Města pod Landštejnem."),
+    15: ("Jelínkovi", "Rod z Ratibořských Hor u Tábora."),
 }
 
 # Příbuzní mimo přímou linii (sourozenci, strýcové…): k = číslo předka, ke kterému patří.
