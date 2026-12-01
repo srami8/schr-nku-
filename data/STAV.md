@@ -51,7 +51,7 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
   stopa Jelinek (Deutsch-Bernschlag 10, deník #7); mlýn Dietreichs čp. 1 v r. 1927 (deník #9).
 - Šrámkovi: František Šrámek z Votic (SOA Praha – eBadatelna, jen prohlížeč, host zatím neodblokovaný);
   Marie Jelínková z Ratibořských Hor (SOA Třeboň, digi.ceskearchivy.cz/RatiborskeHory).
-- Doporučeno Radkovi: zeptat se bratrance Jiřího Schramhausera (Plzeň) na rodinné dokumenty – sňatek
+- Doporučeno Radkovi: zeptat se Jiřího Schramhausera (Plzeň; syn Jaroslava, bratrance dědy Jana) na rodinné dokumenty – sňatek
   Jan Schramhauser × Marie Marešová, odkud byla Marie Marešová, rodné listy dědy Jana a jeho sourozenců.
 - Nová Bystřice: online N do 1913, O do 1937 (26B s indexem), Z do 1939 (33A s indexem) – deník #8. Další krok:
   rejstřík Z 1915–1939 a O 1934–1937 na Strnady.

@@ -53,3 +53,5 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
   Parte (dokumenty/parte_jaroslav_schramhauser_2024.jpg): „Jaroslav Schramhauser, zesnul v pondělí dne 22. ledna
   2024 ve věku 82 let“ (tj. * 1941 nebo I/1942); rozloučení v tichosti. Jménem rodiny: Milada (manželka),
   Jiří s rodinou (syn), ostatní příbuzní. (Manželka a syn žijí – jen pro kontakt, ne na web.)
+  **Další oprava (Radek, 1. 12. 2026):** Jaroslav Schramhauser nebyl dědův bratr, ale **bratranec**. (Bratr „Jiří
+  z Plzně“ tedy nebyl – údaj z dřívější zprávy neplatí.) Jaroslavův syn Jiří žije v Plzni nebo okolí.

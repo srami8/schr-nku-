@@ -64,7 +64,7 @@ LINES = {
 # Příbuzní mimo přímou linii (sourozenci, strýcové…): k = číslo předka, ke kterému patří.
 # dict(k=16, n="Josef Novák (1865–1920)", t="Bratr Jana. Kovář v …", r=["klic_zapisu"])
 SIDE = [
-    dict(k=4, n="Jaroslav Schramhauser (asi 1941–2024)", t="Bratr dědy Jana (* 1937). Žil v Plzni, zemřel v pondělí 22. ledna 2024 ve věku 82 let (narozen tedy 1941 nebo začátkem 1942). Podle parte (dokumenty/parte_jaroslav_schramhauser_2024.jpg).", r=[]),
+    dict(k=8, n="Jaroslav Schramhauser (asi 1941–2024)", t="Bratranec dědy Jana (* 1937) – nejspíš syn bratra pradědy Jana (stejné příjmení; neověřeno). Žil v Plzni, zemřel v pondělí 22. ledna 2024 ve věku 82 let (narozen tedy 1941 nebo začátkem 1942). Podle parte (dokumenty/parte_jaroslav_schramhauser_2024.jpg).", r=[]),
     dict(k=4, n="Marie Schramhauserová (provdaná Pěkná)", t="Sestra dědy Jana (* 1937). Za svobodna Schramhauserová, po sňatku Pěkná. Údaj od Radka.", r=[]),
 ]
 
