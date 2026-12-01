@@ -46,3 +46,5 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
   a hned nato „19. 3. 1937“ (upřesnit) (1. 12. 2026).
 - Rodiče dědy Jana (* 1937): **Jan Schramhauser** a **Marie Schramhauserová, rozená Marešová** (Radek, 1. 12. 2026).
   Upřesnění (Radek): správné datum narození dědy je **17. 3. 1937**.
+- Děda Jan měl kromě sestry Marie i bratra **Jiřího Schramhausera**, který žil v **Plzni** a zemřel „tak 2–3 roky zpátky“
+  (asi 2023–2024) (Radek, 1. 12. 2026).
