@@ -37,3 +37,5 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
   německy Dietreichs).
   Upřesnění (Radek): mlýn měl praděda Jan **až po válce, po odsunu Němců** (předtím „Rupův mlýn“ –
   zřejmě po předchozích, nejspíš německých majitelích).
+- Domněnka (Radek, 1. 12. 2026): Schramhauserovi mohli pocházet „odněkud od Jindřichova Hradce, z Radouně
+  nebo odtamtud“ a přistěhovat se do Nové Bystřice.
