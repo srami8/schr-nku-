@@ -55,3 +55,4 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
   Jiří s rodinou (syn), ostatní příbuzní. (Manželka a syn žijí – jen pro kontakt, ne na web.)
   **Další oprava (Radek, 1. 12. 2026):** Jaroslav Schramhauser nebyl dědův bratr, ale **bratranec**. (Bratr „Jiří
   z Plzně“ tedy nebyl – údaj z dřívější zprávy neplatí.) Jaroslavův syn Jiří žije v Plzni nebo okolí.
+- Radek (2. 12. 2026): Johann Schramhauser, zedník z Wenkerschlagu čp. 119 (svědek 1922), byl „dost pravděpodobně“ otec pradědy Jana.

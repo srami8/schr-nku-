@@ -48,6 +48,8 @@ P = {
              note="Údaj od Radka (pravnuk): otec babičky Věry Šrámkové, pocházel z Votic."),
     15: dict(n="Marie Jelínková", y="", st="fam", f=["pocházela z Ratibořských Hor u Tábora, přistěhovala se do Starého Města pod Landštejnem"], r=[],
              note="Údaj od Radka (pravnuk): matka babičky Věry, provdaná Šrámková, za svobodna Jelínková. Rodina Jelinek z Deutsch-Bernschlag (deník #7) s ní tedy nejspíš nesouvisí."),
+    16: dict(n="Johann (Jan) Schramhauser", y="", st="prob", f=["zedník (Maurer) ve Wenkerschlagu (Dolní Radouň?) čp. 119, 1922"], r=["lodherov_snatek_svedek_johann_schramhauser_1922"],
+             note="Pravděpodobný otec pradědy Jana: Radek to považuje za dost pravděpodobné; shoda jména a rodového domu Schramhauserů čp. 119. Přímý doklad (křest pradědy, sňatek rodičů) zatím chybí."),
 }
 
 # Rody = osm větví podle pradědečků a prababiček (čísla 8–15). Doplňte, jakmile je znáte:
