@@ -48,7 +48,7 @@ P = {
              note="Údaj od Radka (pravnuk): otec babičky Věry Šrámkové, pocházel z Votic."),
     15: dict(n="Marie Jelínková", y="", st="fam", f=["pocházela z Ratibořských Hor u Tábora, přistěhovala se do Starého Města pod Landštejnem"], r=[],
              note="Údaj od Radka (pravnuk): matka babičky Věry, provdaná Šrámková, za svobodna Jelínková. Rodina Jelinek z Deutsch-Bernschlag (deník #7) s ní tedy nejspíš nesouvisí."),
-    16: dict(n="Johann (Jan) Schramhauser", y="", st="prob", f=["zedník (Maurer) ve Wenkerschlagu (Dolní Radouň?) čp. 119, 1922"], r=["lodherov_snatek_svedek_johann_schramhauser_1922"],
+    16: dict(n="Johann (Jan) Schramhauser", y="", st="prob", f=["zedník (Maurer) ve Wenkerschlagu (Dolní Radouň) čp. 119, 1922"], r=["lodherov_snatek_svedek_johann_schramhauser_1922"],
              note="Pravděpodobný otec pradědy Jana: Radek to považuje za dost pravděpodobné; shoda jména a rodového domu Schramhauserů čp. 119. Přímý doklad (křest pradědy, sňatek rodičů) zatím chybí."),
 }
 
@@ -80,7 +80,7 @@ ISSUES = [
 # dict(rod=8, nadpis="Hypotéza: Novákové z Lhoty", text="…", polozky=[("Jan Novák", "kmotr 1681…")], zaznamy=["klic"])
 HYPOTEZY = [
     dict(rod=8, nadpis="Hypotéza: Schramhauserové z farnosti Lodhéřov u Jindřichova Hradce",
-         text="Rodina tušila původ „od Jindřichova Hradce, z Radouně“. V matrikách farnosti Lodhéřov (Dolní Radouň, Lodhéřov, Najdek, Studnice, Velký Ratmírov) žili v 19. století Schramhauserové v domě čp. 119 ve vsi Wenkerschlag (nejspíš Dolní Radouň – ověřit). Spojení s pradědou Janem zatím chybí.",
+         text="Rodina tušila původ „od Jindřichova Hradce, z Radouně“. V matrikách farnosti Lodhéřov (Dolní Radouň, Lodhéřov, Najdek, Studnice, Velký Ratmírov) žili v 19. století Schramhauserové v domě čp. 119 ve vsi Wenkerschlag = Dolní Radouň (potvrzeno, deník #22). Spojení s pradědou Janem zatím chybí.",
          polozky=[("Mathias Schramhauser (asi 1855)", "domkářův syn z Wenkerschlagu čp. 119, 1. 2. 1881 si vzal Theresii Kasperovou z Ringerschlagu čp. 76"),
                   ("Matthäus (Mathias) Schramhauser starší", "domkář ve Wenkerschlagu čp. 119, † před 1902; žena Anna roz. Dvořáková ze Studnice (Brunn) čp. 28; děti mj. Mathias (asi 1855, sňatek 1881) a Agnes (* XII/1861, provdaná Madlová, podruhé 1902); svědkem na svatbě ještě 5. 2. 1901 (Mathäus S., Häusler, Wenkerschlag 119 – starší, nebo už syn?)"),
                   ("Johanna Siegelová roz. Schramhauserová", "z Wenkerschlagu čp. 119 – matka snoubenců 1902 a 1906"),
