@@ -83,13 +83,15 @@ HYPOTEZY = [
          text="Rodina tušila původ „od Jindřichova Hradce, z Radouně“. V matrikách farnosti Lodhéřov (Dolní Radouň, Lodhéřov, Najdek, Studnice, Velký Ratmírov) žili v 19. století Schramhauserové v domě čp. 119 ve vsi Wenkerschlag = Dolní Radouň (potvrzeno, deník #22). Spojení s pradědou Janem zatím chybí.",
          polozky=[("Mathias Schramhauser (asi 1855)", "domkářův syn z Wenkerschlagu čp. 119, 1. 2. 1881 si vzal Theresii Kasperovou z Ringerschlagu čp. 76"),
                   ("Matthäus (Mathias) Schramhauser starší", "domkář ve Wenkerschlagu čp. 119, † před 1902; žena Anna roz. Dvořáková ze Studnice (Brunn) čp. 28; děti mj. Mathias (asi 1855, sňatek 1881) a Agnes (* XII/1861, provdaná Madlová, podruhé 1902); svědkem na svatbě ještě 5. 2. 1901 (Mathäus S., Häusler, Wenkerschlag 119 – starší, nebo už syn?)"),
+                  ("děti Mathiase a Theresie (N Lodhéřov 1881–1889)", "Franz * 15. 8. 1885 (ženil se 28. 1. 1912, Vídeň?), Maria * 5. 4. 1888 († 4/1888), Maria * 21. 8. 1889 († 16. 9. 1890); syn Johann v letech IX/1881–1889 není → narozen spíš II–IX/1881, nebo po roce 1889"),
+                  ("Christof Schramhauser", "podruh (Inwohner) ve Wenkerschlagu čp. 119 (109?) – otec Johanny, provdané Tirgalové (Wenkerschlag 51); vztah k Matthäusovi nejasný; zřejmě i přípisek „Christoph Schramhauser“ v rejstříku oddaných"),
                   ("Johanna Siegelová roz. Schramhauserová", "z Wenkerschlagu čp. 119 – matka snoubenců 1902 a 1906"),
                   ("Antonia Hansalová roz. Schramhauserová", "z Wenkerschlagu čp. 15/35 – jiná větev; synové Martin (1872), Franz (1879), Johann (1883)"),
                   ("Agnes Schramhauserová", "z Wenkerschlagu čp. 119, provdaná Madlová v Lodhéřově (Riegerschlag 113); syn Karl Madl, kovář(?), * 27. 9. 1891, ženil se 12. 7. 1921"),
                   ("Johann Schramhauser, zedník", "Wenkerschlag čp. 119, 17. 1. 1922 svědkem na svatbě v Lodhéřově – možná praděda Jan (mlynář po 1945), nebo jeho otec či příbuzný"),
                   ("Christoph Schramhauser", "přípisek v rejstříku oddaných Lodhéřov 1807–1907, rok neznámý"),
                   ("rejstřík zemřelých Lodhéřov", "Schramhauser – Wenkerschlag 119: Anna 1846, (Catharina? 1855), […] 1885, Maria 1888 (čp. 118) a 1890, Anna 1893")],
-         zaznamy=["lodherov_snatek_mathias_schramhauser_1881", "lodherov_snatek_agnes_schramhauser_1902", "lodherov_snatek_svedek_johann_schramhauser_1922"]),
+         zaznamy=["lodherov_snatek_mathias_schramhauser_1881", "lodherov_snatek_agnes_schramhauser_1902", "dolni_radoun_krest_franz_schramhauser_1885", "lodherov_snatek_svedek_johann_schramhauser_1922"]),
 ]
 
 # Předek v rodokmenu vícekrát (příbuzní rodiče): {alias: hlavní číslo}, např. {350: 140}
