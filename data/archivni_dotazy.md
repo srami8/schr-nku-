@@ -14,3 +14,11 @@ Co by šlo zjistit jen v badatelně archivu nebo na matričním úřadě (a pro�
 - Přidělení konfiskátu (mlýn po odsunutých Němcích) – spisy osidlovací komise / národní správy a ONV
   Jindřichův Hradec: **Státní okresní archiv Jindřichův Hradec** (badatelna). Mohou uvádět, odkud nový
   majitel přišel. Pozemkové knihy / katastr: převod vlastnictví.
+
+## Johann Schramhauser, zedník z Dolní Radouně čp. 119 (pravděpodobný prapraděda, č. 16)
+- Křest nejspíš 1890–1905 v knize **N Lodhéřov 1890–1926** (fara Lodhéřov; Dolní Radouň = Wenkerschlag), kniha je
+  **na matričním úřadě Jindřichův Hradec**. Zápisy starší 100 let (narození do r. 1926) vydá úřad **komukoli**
+  (§ 25b zák. 301/2000 Sb.) – žádat o **doslovný výpis** zápisu o narození Johanna Schramhausera, Dolní Radouň čp. 119,
+  asi 1890–1905, rodiče nejspíš Mathias Schramhauser (zedník) a Theresie roz. Kasperová.
+- Současně se zeptat i na narození **Jana Schramhausera (pradědy)** asi 1900–1915 v téže knize (otec Johann, zedník).
+
