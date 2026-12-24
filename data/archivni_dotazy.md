@@ -22,3 +22,9 @@ Co by šlo zjistit jen v badatelně archivu nebo na matričním úřadě (a pro�
   asi 1890–1905, rodiče nejspíš Mathias Schramhauser (zedník) a Theresie roz. Kasperová.
 - Současně se zeptat i na narození **Jana Schramhausera (pradědy)** asi 1900–1915 v téže knize (otec Johann, zedník).
 
+## Marie Jelínková (prababička, č. 15) – Ratibořské Hory
+- Online index fary 1882–1926 ji nezná → narozena nejspíš po r. 1926 (nebo jinde). Kniha N 1889–1949 je na
+  **matričním úřadě Ratibořské Hory**. Zápis mladší 100 let vydá jen rodině – Radek (pravnuk) s doložením
+  příbuzenství (rodné listy: Radek → matka Martina → babička Věra Šrámková → Marie Jelínková).
+- Nejdřív zjistit v rodině rok a místo narození (rodný/oddací list babičky Věry uvádí jméno matky).
+
